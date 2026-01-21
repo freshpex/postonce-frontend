@@ -1,0 +1,39 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#660033;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a33d1f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9900;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#gradient)" />
+  
+  <!-- Stylized "P" and "1" -->
+  <g transform="translate(100, 100)">
+    <!-- Letter P -->
+    <path d="M -45 -50 L -45 50 M -45 -50 L -15 -50 Q 5 -50 5 -30 Q 5 -10 -15 -10 L -45 -10" 
+          stroke="white" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Number 1 with arrow -->
+    <path d="M 15 -40 L 25 -50 L 25 50 M 15 -40 L 25 -40" 
+          stroke="white" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Share arrows -->
+    <g opacity="0.9">
+      <path d="M -30 20 L -10 35 M -10 35 L -25 35" 
+            stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 35 20 L 50 10 M 50 10 L 50 20" 
+            stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 35 -20 L 50 -10 M 50 -10 L 45 -20" 
+            stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  
+  <!-- Sparkle effects -->
+  <circle cx="170" cy="40" r="3" fill="white" opacity="0.8"/>
+  <circle cx="180" cy="70" r="2" fill="white" opacity="0.6"/>
+  <circle cx="30" cy="180" r="2.5" fill="white" opacity="0.7"/>
+  <circle cx="160" cy="170" r="2" fill="white" opacity="0.6"/>
+</svg>

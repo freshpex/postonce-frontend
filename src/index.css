@@ -1,0 +1,120 @@
+/* TailwindCSS v4 - Import all utilities */
+@import "tailwindcss";
+
+/* PostOnce Custom Theme using @theme directive (TailwindCSS v4) */
+@theme {
+  /* Custom color palette */
+  --color-postonce-1: #660033;
+  --color-postonce-2: #6e0830;
+  --color-postonce-3: #750f2e;
+  --color-postonce-4: #7d172b;
+  --color-postonce-5: #851f29;
+  --color-postonce-6: #8c2626;
+  --color-postonce-7: #942e24;
+  --color-postonce-8: #9c3621;
+  --color-postonce-9: #a33d1f;
+  --color-postonce-10: #ab451c;
+  --color-postonce-11: #b24c1a;
+  --color-postonce-12: #ba5417;
+  --color-postonce-13: #c25c14;
+  --color-postonce-14: #c96312;
+  --color-postonce-15: #d16b0f;
+  --color-postonce-16: #d9730d;
+  --color-postonce-17: #e07a0a;
+  --color-postonce-18: #e88208;
+  --color-postonce-19: #f08a05;
+  --color-postonce-20: #f79103;
+  --color-postonce-accent: #ff9900;
+
+  /* Custom animations */
+  --animate-gradient: gradient 3s ease infinite;
+}
+
+/* Keyframes */
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Base styles */
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background-color: rgb(249 250 251);
+  color: rgb(17 24 39);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom component classes */
+.btn-primary {
+  background: linear-gradient(to right, #660033, #ab451c);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #660033;
+  border: 2px solid #660033;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #660033;
+  color: white;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #660033, #ab451c, #ff9900);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.team-default {
+  background: linear-gradient(90deg, #660033, #ab451c);
+  color: white;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 3s ease infinite;
+}
+
