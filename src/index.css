@@ -104,6 +104,32 @@ body {
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
 }
 
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid rgb(229 231 235);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.2s;
+  background-color: white;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #ff9900;
+  box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.1);
+}
+
+.input:disabled {
+  background-color: rgb(243 244 246);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.input::placeholder {
+  color: rgb(156 163 175);
+}
+
 .team-default {
   background: linear-gradient(90deg, #660033, #ab451c);
   color: white;
